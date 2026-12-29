@@ -3,8 +3,8 @@
 | Campo | Valor |
 |---|---|
 | Documento | Passagem de trabalho |
-| Versão | 0.1.0 |
-| Data | 28-12-2026 |
+| Versão | 0.2.0 |
+| Data | 29-12-2026 |
 
 > O que precisa saber, por cima, quem abre uma sessão nova: o trabalho mais
 > recente, numa frase curta por entrega, da mais nova para a mais velha. O
@@ -18,6 +18,9 @@
 
 ## Trabalho mais recente
 
+- 29-12-2026: definido o que entra no MVP, com o trabalho dividido em 36
+  sessões; continua pela sessão 1 da
+  [ordem das sessões do MVP](<TASKS.md#ordem-das-sessões-do-mvp>).
 - 28-12-2026: visão geral do sistema aprovada, estrutura de documentação dos
   módulos e começo do módulo motor.
 
@@ -26,6 +29,7 @@
 | Versão | Data | Alteração | Origem da alteração |
 |---|---|---|---|
 | 0.1.0 | 28-12-2026 | Criação inicial. | Criação da estrutura de documentação |
+| 0.2.0 | 29-12-2026 | Entrega da definição do MVP. | Definição do MVP |
 
 <!-- rodape -->
 ---
