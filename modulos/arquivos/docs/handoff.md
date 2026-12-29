@@ -23,6 +23,9 @@
   entrega, os requisitos, as condições do desenho e os dados, e o
   [tasks.md](<tasks.md>), com a tarefa dele no MVP.
 - O módulo não tem `architecture.md`, `schemas/` nem código.
+- O bloco YAML dos [dados](<concept.md#dados>) ainda falta. O da cena não é
+  daqui: fica no [concept.md do motor](<../../motor/docs/concept.md#dados>), na
+  tarefa 1 dele.
 
 ## Por onde continua
 

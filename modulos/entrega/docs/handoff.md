@@ -32,6 +32,9 @@
 - Pela tarefa 1 do [tasks.md](<tasks.md#em-aberto>), apps de verdade recebem o
   som, logo depois do app mínimo de teste, que é a primeira das
   [sessões do MVP](<../../../TASKS.md#ordem-das-sessões-do-mvp>).
+- A tarefa 2 inclui a gravação de uma hora com a mistura dos apps, que a
+  [tarefa 2 do conversao-de-ritmo](<../../conversao-de-ritmo/docs/tasks.md#em-aberto>)
+  só pode conferir com o som da placa.
 
 ## Controle de versão
 

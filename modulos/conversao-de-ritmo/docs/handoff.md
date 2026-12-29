@@ -32,6 +32,9 @@
   ordem das
   [sessões do MVP](<../../../TASKS.md#ordem-das-sessões-do-mvp>), depois do app
   mínimo de teste.
+- A tarefa 2 se confere com o som da placa no app mínimo de teste, porque a
+  mistura dos apps só existe depois dela; a conferência com a mistura fica na
+  [tarefa 2 do entrega](<../../entrega/docs/tasks.md#em-aberto>).
 
 ## Controle de versão
 
