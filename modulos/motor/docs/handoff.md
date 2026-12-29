@@ -4,8 +4,8 @@
 |---|---|
 | Documento | Passagem do módulo motor |
 | Módulo | motor |
-| Versão | 0.1.0 |
-| Data | 28-12-2026 |
+| Versão | 0.2.0 |
+| Data | 29-12-2026 |
 
 > Onde o trabalho no módulo motor parou e por onde ele continua, para quem
 > chega numa sessão nova. É sempre o último documento do módulo a ser
@@ -21,19 +21,21 @@
 
 - O módulo tem o [concept.md](<concept.md>), com o papel, o que recebe e o que
   entrega, os requisitos, as condições do desenho e os dados, e o
-  [tasks.md](<tasks.md>).
+  [tasks.md](<tasks.md>), com as tarefas divididas por sessão.
 - O módulo não tem `architecture.md`, `schemas/` nem código.
 
 ## Por onde continua
 
-- Pelo primeiro item em aberto do [tasks.md](<tasks.md#em-aberto>): o bloco
-  YAML dos dados do motor, no `concept.md`.
+- Pela tarefa 1 do [tasks.md](<tasks.md#em-aberto>), os dados do motor, na ordem
+  das [sessões do MVP](<../../../TASKS.md#ordem-das-sessões-do-mvp>), depois das
+  provas.
 
 ## Controle de versão
 
 | Versão | Data | Alteração | Origem da alteração |
 |---|---|---|---|
 | 0.1.0 | 28-12-2026 | Criação inicial. | Começo do módulo motor |
+| 0.2.0 | 29-12-2026 | Continuação pela tarefa 1, depois das provas. | Definição do MVP |
 
 <!-- rodape -->
 ---
