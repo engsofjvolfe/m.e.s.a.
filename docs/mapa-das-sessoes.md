@@ -31,7 +31,7 @@
 
 Nas caixas vermelhas, nada segue sem a decisão de quem conduz o projeto. Se este
 mapa diferir das regras de trabalho do projeto ou do que está escrito na tarefa,
-valem elas.
+valem elas. Seta pontilhada não avança: ou volta, ou para, ou só anota.
 
 ## O fluxo de toda sessão
 
@@ -78,7 +78,7 @@ flowchart TD
   GE --> P1
   P1 --> G1
   G1 --> RQ
-  RQ -->|"construção"| CO
+  RQ -->|"construção, módulo sem código"| CO
   CO --> FA
   FA -->|"código do projeto"| PT
   PT --> AC
@@ -86,11 +86,11 @@ flowchart TD
   PT -.->|"o erro passou sem teste falhar"| FA
   FA -->|"prova ou conferência"| AC
   RQ -->|"prova ou conferência"| FA
-  RQ -->|"módulo que já tem código"| CF
-  CF --> TK
+  RQ -->|"construção, módulo que já tem código"| CF --> CO
+  CF -.->|"diferença achada"| TK
   RQ & CO & FA -.->|"escolha real"| DE
   DE -.->|"fonte da lista de erros"| PT
-  DE --> TK
+  DE -.-> TK
   TK --> HA
   HA --> RA
   RA --> CH
